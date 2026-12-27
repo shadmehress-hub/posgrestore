@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes:
+    light --default,
+    dark --prefersdark,
+    pastel,
+    retro,
+    coffee,
+    forest,
+    cyberpunk,
+    synthwave,
+    luxury,
+    autumn,
+    valentine,
+    aqua,
+    business,
+    night,
+    dracula;
+}
+
+:root {
+  color-scheme: light dark;
+}
+
+:root[data-theme="forest"],
+:root[data-theme="dark"],
+:root[data-theme="coffee"],
+:root[data-theme="synthwave"],
+:root[data-theme="luxury"],
+:root[data-theme="business"],
+:root[data-theme="night"],
+:root[data-theme="dracula"] {
+  color-scheme: dark;
+}
+
+:root[data-theme="light"],
+:root[data-theme="pastel"],
+:root[data-theme="retro"],
+:root[data-theme="cyberpunk"],
+:root[data-theme="autumn"],
+:root[data-theme="valentine"],
+:root[data-theme="aqua"] {
+  color-scheme: light;
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
